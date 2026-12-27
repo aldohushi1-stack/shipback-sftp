@@ -46,6 +46,6 @@
   },
   "dependencies": {
     "@napi-rs/keyring": "^2.1.0",
-    "ssh2": "^1.17.0"
+    "ssh2": "^2.0.0"
   }
 }
